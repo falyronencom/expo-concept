@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Экспофорум — три наброска главной страницы (концепция)</title>
+<meta name="description" content="Наброски концепции главной страницы. Не официальный сайт компании «Экспофорум».">
+<meta name="theme-color" content="#f5f4f0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300..800&display=swap" rel="stylesheet">
+<style>
+  :root { --paper: #f5f4f0; --ink: #15161a; --text: #3a3c43; --mute: #6b6d75; --rule: #dcd9d0; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 400 17px/1.5 "Geologica", system-ui, "Segoe UI", Arial, sans-serif; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: clamp(28px, 6vw, 84px) clamp(18px, 4vw, 48px) 48px; }
+  .kick { margin: 0 0 14px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--mute); }
+  h1 { margin: 0; max-width: 18ch; font-weight: 700; font-size: clamp(30px, 4.6vw, 60px); line-height: 1.04; letter-spacing: -.02em; }
+  .lead { margin: 18px 0 0; max-width: 46ch; font-size: clamp(16px, 1.5vw, 19px); color: var(--text); }
+  .list { list-style: none; margin: clamp(32px, 5vw, 64px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(18px, 2.4vw, 32px); }
+  .list > li { display: flex; }
+  .card { display: flex; flex: 1; flex-direction: column; color: inherit; text-decoration: none; }
+  .card__shot { display: block; aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--rule); border-radius: 16px; background: #fff; }
+  .card__shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .5s ease; }
+  .card:hover .card__shot img { transform: scale(1.03); }
+  .card__row { display: flex; align-items: baseline; gap: 12px; margin-top: 18px; }
+  .card__n { font-size: 14px; color: var(--mute); font-variant-numeric: tabular-nums; }
+  .card__t { font-size: clamp(24px, 2.4vw, 32px); font-weight: 700; line-height: 1.1; letter-spacing: -.01em; }
+  .card__d { margin: 8px 0 16px; color: var(--text); }
+  .card__go { align-self: flex-start; margin-top: auto; padding: 10px 18px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 15px; font-weight: 600; }
+  .card:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; border-radius: 18px; }
+  .foot { max-width: 70ch; margin-top: clamp(40px, 6vw, 80px); padding-top: 18px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--mute); }
+  @media (max-width: 860px) { .list { grid-template-columns: 1fr; gap: 36px; } }
+  @media (prefers-reduced-motion: reduce) { .card__shot img { transition: none; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <p class="kick">Концепция · декабрь 2026</p>
+    <h1>Экспофорум: три наброска главной страницы</h1>
+    <p class="lead">Три варианта главной на настоящих датах, знаках и фото выставок. Каждый открывается на компьютере и на телефоне.</p>
+  </header>
+
+  <ol class="list">
+    <li>
+      <a class="card" href="live_v1_sezon/index.html">
+        <span class="card__shot"><img src="cover/s1_sezon.jpg" alt="Первый экран наброска «Сезон»" width="960" height="600"></span>
+        <span class="card__row"><span class="card__n">1</span><span class="card__t">Сезон</span></span>
+        <span class="card__d">Год выставок как календарь.</span>
+        <span class="card__go">Открыть</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="live_v2_afisha/index.html">
+        <span class="card__shot"><img src="cover/s2_afisha.jpg" alt="Первый экран наброска «Афиша»" width="960" height="600"></span>
+        <span class="card__row"><span class="card__n">2</span><span class="card__t">Афиша</span></span>
+        <span class="card__d">Первый экран отдан ближайшей выставке.</span>
+        <span class="card__go">Открыть</span>
+      </a>
+    </li>
+    <li>
+      <a class="card" href="live_v3_marshrut/index.html">
+        <span class="card__shot"><img src="cover/s3_marshrut.jpg" alt="Первый экран наброска «Маршрут»" width="960" height="600"></span>
+        <span class="card__row"><span class="card__n">3</span><span class="card__t">Маршрут</span></span>
+        <span class="card__d">Сезон как линия со станциями.</span>
+        <span class="card__go">Открыть</span>
+      </a>
+    </li>
+  </ol>
+
+  <p class="foot">Набросок концепции, не официальный сайт компании «Экспофорум». Даты, тексты, знаки выставок и фото взяты с сайтов компании.</p>
+</main>
+</body>
+</html>

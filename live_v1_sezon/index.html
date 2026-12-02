@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Экспофорум — набросок «Сезон»</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Набросок концепции главной страницы. Не официальный сайт компании «Экспофорум».">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sezon.css">
+</head>
+<body>
+<a class="skip" href="#season">К календарю выставок</a>
+
+<header class="top">
+  <div class="top__in">
+    <button class="top__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <a class="brand" href="#" aria-label="Экспофорум, на главную">экспофорум</a>
+    <nav class="top__nav" aria-label="Разделы">
+      <a href="#season">Выставки</a>
+      <a href="#plan">Участникам</a>
+      <a href="#visit">Посетителям</a>
+      <a href="#services">Стенды и услуги</a>
+      <a href="#about">О компании</a>
+    </nav>
+    <div class="top__aux">
+      <a class="top__cal" href="#season">Календарь 2027<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+      <button class="top__search" type="button" aria-label="Поиск"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__nav" aria-label="Меню">
+    <a href="#season">Выставки</a>
+    <a href="#plan">Участникам</a>
+    <a href="#visit">Посетителям</a>
+    <a href="#services">Стенды и услуги</a>
+    <a href="#news">Новости</a>
+    <a href="#about">О компании</a>
+  </nav>
+  <p class="menu__contacts" id="menuContacts"></p>
+</div>
+
+<main>
+  <section class="hero" aria-label="Ближайшие выставки">
+    <div class="hero__in">
+      <div class="hero__text">
+        <p class="hero__label"><i></i><span id="heroLabel">Ближайшая выставка</span></p>
+        <h1 class="hero__title" id="heroTitle">Образование и карьера</h1>
+        <p class="hero__edition" id="heroEdition"></p>
+        <div class="hero__foot">
+          <div>
+            <p class="hero__dates" id="heroDates"></p>
+            <p class="hero__count" id="heroCount"></p>
+          </div>
+          <a class="hero__arrow" id="heroLink" href="#" target="_blank" rel="noopener" aria-label="Сайт выставки">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M13 51 51 13M21 13h30v30"/></svg>
+          </a>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <div class="hero__frame"><img id="heroImg" src="../live_common/img/photo/edu_easel.jpg" alt=""></div>
+        <figcaption class="hero__cap" id="heroCap"></figcaption>
+        <div class="hero__ctrl">
+          <span class="hero__num" id="heroNum">1 / 7</span>
+          <button type="button" class="hero__btn" id="heroPrev" aria-label="Предыдущая выставка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+          <button type="button" class="hero__btn" id="heroNext" aria-label="Следующая выставка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        </div>
+      </figure>
+      <aside class="hero__side">
+        <span class="hero__vert" id="heroKind" aria-hidden="true">Выставка</span>
+        <svg class="barcode" id="barcode" viewBox="0 0 30 320" preserveAspectRatio="none" role="img" aria-label="Год по неделям: тёмные полосы — недели выставок"></svg>
+        <span class="hero__year" aria-hidden="true">2027</span>
+      </aside>
+      <nav class="tiles" aria-label="Быстрые действия">
+        <a class="tile" href="#plan"><span>Стать участником</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5h18M5 20.5V9.5h14v11M4.5 9.5 6.5 5h11l2 4.5M9.5 20.5v-5h5v5"/></svg></a>
+        <a class="tile" href="#visit"><span>Посетителю</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7h17v3.2a1.8 1.8 0 0 0 0 3.6V17h-17v-3.2a1.8 1.8 0 0 0 0-3.6z"/><path d="M14.5 7.5v9" stroke-dasharray="1.4 1.8"/></svg></a>
+        <a class="tile" href="#services"><span>Застройка стендов</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12 4 7.5"/></svg></a>
+        <a class="tile" href="#visit"><span>Гостиницы и дорога</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-5.8-6.5-11a6.5 6.5 0 0 1 13 0c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="season" id="season" aria-labelledby="seasonTitle">
+    <div class="wrap">
+      <div class="season__grid" id="seasonGrid">
+        <div class="season__head">
+          <h2 class="h2" id="seasonTitle">Выставки 2027<sup id="seasonCount">14</sup></h2>
+          <div class="months" id="months" role="group" aria-label="Показать месяц"></div>
+          <a class="calink" id="icsLink" href="#season"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/></svg>Добавить выставки в свой календарь<svg class="calink__arr" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wall" id="wall" aria-labelledby="wallTitle">
+    <div class="wrap">
+      <div class="wall__head">
+        <h2 class="h2" id="wallTitle">Как это было</h2>
+        <p class="wall__note">Кадры прошлого сезона — из галерей на сайтах выставок.</p>
+      </div>
+      <div class="wall__grid" id="wallGrid"></div>
+    </div>
+  </section>
+
+  <section class="plan" id="plan" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="plan__head">
+        <h2 class="h2" id="planTitle">Участникам</h2>
+        <p class="plan__lead">Условия участия и заявка — на сайте каждой выставки. Стенд, перевозку экспонатов и гостиницу для команды можно заказать у «Экспофорума».</p>
+      </div>
+      <p class="plan__label">Заявка на участие — на сайте выставки</p>
+      <div class="plan__logos" id="planLogos"></div>
+      <div class="plan__services" id="services">
+        <div>
+          <h3 class="plan__sub">Стенды и услуги</h3>
+          <p class="plan__contact" id="planContact"></p>
+        </div>
+        <ol class="services__list" id="servicesList"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="visit__head">
+        <h2 class="h2" id="visitTitle">Три площадки — на проспекте Победителей</h2>
+        <p class="visit__lead" id="transit"></p>
+      </div>
+      <div class="visit__grid" id="venues"></div>
+      <div class="hotels">
+        <p class="hotels__title">Где остановиться</p>
+        <ul class="hotels__list" id="hotels"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="facts__head">
+        <h2 class="h2" id="aboutTitle">Экспофорум</h2>
+        <p class="facts__lead" id="aboutLead"></p>
+      </div>
+      <div class="facts__row" id="facts"></div>
+    </div>
+  </section>
+
+  <section class="news" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="news__head">
+        <h2 class="h2" id="newsTitle">Новости</h2>
+        <a class="more" href="https://expoforum.by/news/" target="_blank" rel="noopener">Все новости<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+      </div>
+      <div class="news__row" id="newsRow"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__mark">экспофорум</p>
+    <div class="foot__cols">
+      <div><p class="foot__h">Контакты</p><p id="footContacts"></p></div>
+      <div><p class="foot__h">Разделы</p>
+        <p><a href="#season">Выставки 2027</a><br><a href="#plan">Участникам</a><br><a href="#visit">Посетителям</a><br><a href="#services">Стенды и услуги</a><br><a href="#news">Новости</a></p></div>
+      <div><p class="foot__h">Сайты выставок</p><p id="footSites"></p></div>
+    </div>
+    <p class="foot__note">Набросок концепции главной страницы, 2026. Не официальный сайт компании «Экспофорум». Даты, тексты, знаки выставок и фото — с сайтов компании.</p>
+  </div>
+</footer>
+
+<aside class="badge" aria-label="О наброске">
+  <span class="badge__dot"></span><span class="badge__txt">Набросок «Сезон»</span>
+  <a href="../live_v2_afisha/index.html">«Афиша»<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+  <a href="../live_v3_marshrut/index.html">«Маршрут»<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+</aside>
+
+<script src="../live_common/data.js"></script>
+<script src="sezon.js"></script>
+</body>
+</html>

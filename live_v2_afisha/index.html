@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Экспофорум — набросок «Афиша»</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Набросок концепции главной страницы. Не официальный сайт компании «Экспофорум».">
+<meta name="theme-color" content="#0f1a44">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="afisha.css">
+</head>
+<body>
+<a class="skip" href="#afisha">К афише выставок</a>
+
+<div class="util">
+  <div class="wrap util__in">
+    <p>Выставочное предприятие в Минске · с 1994 года</p>
+    <nav aria-label="Служебное"><a href="#afisha">Календарь 2027</a><a href="#minsk">Гостиницы</a><a href="#contacts">Контакты</a><a id="utilPhone" href="#"></a></nav>
+  </div>
+</div>
+
+<header class="head">
+  <div class="wrap head__in">
+    <a class="logo" href="#" aria-label="Экспофорум, на главную">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#004a8f"/><path d="M11 29V20a9 9 0 0 1 9-9h9v18z" fill="#ffd100"/></svg>
+      <span class="logo__txt"><b>Экспофорум</b><small>выставочное предприятие</small></span>
+    </a>
+    <nav class="head__nav" aria-label="Разделы">
+      <a href="#afisha">Выставки</a><a href="#participants">Участникам</a><a href="#doors">Посетителям</a><a href="#participants">Застройка стендов</a><a href="#about">О компании</a>
+    </nav>
+    <div class="head__aux">
+      <button class="head__search" type="button" aria-label="Поиск"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+      <a class="btn btn--gold head__cta" href="#participants">Стать участником</a>
+      <button class="head__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__nav" aria-label="Меню">
+    <a href="#afisha">Выставки 2027</a><a href="#participants">Участникам</a><a href="#doors">Посетителям</a><a href="#participants">Застройка стендов</a><a href="#minsk">Приехать в Минск</a><a href="#news">Новости</a><a href="#about">О компании</a>
+  </nav>
+  <a class="btn btn--gold menu__cta" href="#participants">Стать участником</a>
+</div>
+
+<main>
+  <section class="hero" aria-roledescription="карусель" aria-label="Ближайшие выставки">
+    <div class="hero__panel">
+      <svg class="ribbon ribbon--v" id="ribbonHero" aria-hidden="true"></svg>
+      <div class="hero__content" id="heroContent">
+        <p class="hero__label"><span class="hero__emb"><img id="heroEmb" src="../live_common/img/emblem/edu.png" alt=""></span><span id="heroLabel">Скоро</span></p>
+        <h1 class="hero__title" id="heroTitle">Образование и карьера</h1>
+        <p class="hero__sub" id="heroSub"></p>
+        <p class="hero__dates" id="heroDates"></p>
+        <p class="hero__venue" id="heroVenue"></p>
+        <div class="hero__btns">
+          <a class="btn btn--gold" id="heroJoin" href="#participants">Стать участником</a>
+          <a class="btn btn--line" id="heroAll" href="#afisha">Все выставки 2027</a>
+        </div>
+      </div>
+      <div class="hero__ctrl">
+        <button type="button" class="hero__arr" id="heroPrev" aria-label="Предыдущая выставка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+        <div class="dots" id="dots" role="tablist" aria-label="Выставки"></div>
+        <button type="button" class="hero__arr" id="heroNext" aria-label="Следующая выставка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        <button type="button" class="hero__play" id="heroPlay" aria-label="Остановить смену выставок"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5.5v13l11-6.5z"/></svg></button>
+      </div>
+    </div>
+    <figure class="hero__photo">
+      <img id="heroImg" src="../live_common/img/photo/edu_easel.jpg" alt="">
+      <figcaption id="heroCap"></figcaption>
+    </figure>
+  </section>
+
+  <section class="doors" id="doors" aria-labelledby="doorsTitle">
+    <div class="wrap">
+      <h2 class="doors__title" id="doorsTitle">Что вы хотите сделать?</h2>
+      <div class="doors__row">
+        <a class="door" href="#afisha">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 9.5h24v4.2a2.6 2.6 0 0 0 0 5.2v4.6H4v-4.6a2.6 2.6 0 0 0 0-5.2z"/><path d="M20 10v13" stroke-dasharray="1.6 2.2"/></svg>
+          <span class="door__t">Прийти на выставку</span><span class="door__s">Даты, места и сайты выставок</span><i class="door__go"></i></a>
+        <a class="door" href="#participants">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 27h24M6.5 27V13h19v14M5.5 13 8 7h16l2.5 6M12.5 27v-6.5h7V27"/></svg>
+          <span class="door__t">Стать участником</span><span class="door__s">Выбрать выставку и подать заявку</span><i class="door__go"></i></a>
+        <a class="door" href="#participants">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m16 4 11 6v12l-11 6-11-6V10zM16 16l11-6M16 16v12M16 16 5 10"/></svg>
+          <span class="door__t">Заказать стенд</span><span class="door__s">Проект, дизайн и строительство</span><i class="door__go"></i></a>
+        <a class="door" href="#minsk">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28s-8.5-7.6-8.5-14.3a8.5 8.5 0 0 1 17 0C24.5 20.4 16 28 16 28z"/><circle cx="16" cy="13.5" r="3.2"/></svg>
+          <span class="door__t">Приехать в Минск</span><span class="door__s">Гостиницы и как добраться</span><i class="door__go"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="afisha" id="afisha" aria-labelledby="afishaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="afishaTitle"><span class="sec-title__hot">Афиша</span> 2027</h2>
+        <p class="sec-note" id="afishaNote"></p>
+      </div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section class="moments" aria-labelledby="momentsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="momentsTitle">Как это было</h2>
+        <div class="moments__arrows">
+          <button type="button" id="momPrev" aria-label="Назад"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6-6 6 6 6"/></svg></button>
+          <button type="button" id="momNext" aria-label="Вперёд"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <div class="moments__track" id="moments"></div>
+  </section>
+
+  <section class="numbers" aria-label="Цифры">
+    <svg class="ribbon ribbon--h" id="ribbonNumbers" aria-hidden="true"></svg>
+    <div class="wrap numbers__row" id="numbers"></div>
+  </section>
+
+  <section class="participants" id="participants" aria-labelledby="partTitle">
+    <div class="wrap participants__in">
+      <div class="participants__intro">
+        <h2 class="sec-title" id="partTitle">Участникам</h2>
+        <p class="participants__lead">Выберите выставку в афише. Стенд, перевозку экспонатов и гостиницу для команды можно заказать здесь же.</p>
+        <div class="participants__contact" id="partContact"></div>
+      </div>
+      <ol class="services" id="services"></ol>
+    </div>
+  </section>
+
+  <section class="minsk" id="minsk" aria-labelledby="minskTitle">
+    <div class="wrap minsk__in">
+      <div>
+        <h2 class="sec-title" id="minskTitle">Приехать в Минск</h2>
+        <p class="minsk__lead">Все три площадки — на проспекте Победителей.</p>
+        <div class="venues" id="venues"></div>
+        <p class="minsk__transit" id="transit"></p>
+      </div>
+      <div class="minsk__side">
+        <figure class="minsk__photo"><img src="../live_common/img/photo/manezh_facade.jpg" alt="Футбольный манеж" loading="lazy"><figcaption id="minskPhotoCap"></figcaption></figure>
+        <div class="minsk__hotels">
+        <h3 class="minsk__h">Где остановиться</h3>
+        <ul class="hotels" id="hotels"></ul>
+        <a class="link" href="https://expoforum.by/hotels/" target="_blank" rel="noopener">Все гостиницы и бронирование<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="news" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title" id="newsTitle">Новости</h2>
+        <a class="link" href="https://expoforum.by/news/" target="_blank" rel="noopener">Все новости<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+      </div>
+      <div class="news__grid" id="newsGrid"></div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about__in">
+      <h2 class="sec-title" id="aboutTitle">О компании</h2>
+      <p class="about__text" id="aboutText"></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot" id="contacts">
+  <svg class="ribbon ribbon--h" id="ribbonFoot" aria-hidden="true"></svg>
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#004a8f"/><path d="M11 29V20a9 9 0 0 1 9-9h9v18z" fill="#ffd100"/></svg>
+      <p class="foot__name">Экспофорум</p>
+    </div>
+    <div class="foot__cols">
+      <div><p class="foot__h">Контакты</p><p id="footContacts"></p></div>
+      <div><p class="foot__h">Выставки</p><p id="footSites"></p></div>
+      <div><p class="foot__h">Разделы</p><p><a href="#afisha">Афиша 2027</a><br><a href="#participants">Участникам</a><br><a href="#minsk">Приехать в Минск</a><br><a href="#news">Новости</a><br><a href="#about">О компании</a></p></div>
+    </div>
+    <p class="foot__note">Набросок концепции главной страницы, 2026. Не официальный сайт компании «Экспофорум». Знак и логотип в шапке — набросок. Даты, тексты, знаки выставок и фото — с сайтов компании.</p>
+  </div>
+</footer>
+
+<aside class="badge" aria-label="О наброске">
+  <span class="badge__dot"></span><span class="badge__txt">Набросок «Афиша»</span>
+  <a href="../live_v1_sezon/index.html">«Сезон»<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+  <a href="../live_v3_marshrut/index.html">«Маршрут»<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4 3h5v5"/></svg></a>
+</aside>
+
+<script src="../live_common/data.js"></script>
+<script src="afisha.js"></script>
+</body>
+</html>
